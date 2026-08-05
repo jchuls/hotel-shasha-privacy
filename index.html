@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="호텔 샤샤의 개인정보 처리와 Google Play Games 사용에 관한 안내입니다.">
+  <meta name="robots" content="index,follow">
+  <title>호텔 샤샤 개인정보처리방침</title>
+  <style>
+    :root {
+      --ink: #253136; --muted: #667278; --paper: #fffdf8; --cream: #f5eddd;
+      --gold: #845712; --teal: #397e78; --line: #ded3c0;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); line-height: 1.75; word-break: keep-all;
+      font-family: Pretendard, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      background: radial-gradient(circle at 10% 0%, rgba(184,124,31,.12), transparent 30rem), linear-gradient(180deg,#f8f2e7,#efe5d3);
+    }
+    main { min-height: 100vh; padding: 56px 20px; }
+    article { width: min(860px,100%); margin: auto; overflow: hidden; background: var(--paper); border: 1px solid rgba(132,87,18,.18); border-radius: 22px; box-shadow: 0 24px 70px rgba(67,50,26,.14); }
+    header { padding: 56px 64px 42px; color: #fffaf0; background: linear-gradient(135deg,#263d40,#305f5d 66%,#3d7770); }
+    .eyebrow { margin: 0 0 10px; color: #f0cc81; font-size: .78rem; font-weight: 800; letter-spacing: .18em; }
+    h1 { margin: 0; font-size: clamp(2rem,5vw,3.25rem); line-height: 1.18; letter-spacing: -.045em; }
+    .lead { max-width: 680px; margin: 22px 0 30px; color: #e9f1ed; font-size: 1.08rem; }
+    .meta { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin: 0; }
+    .meta div { padding: 13px 15px; border: 1px solid rgba(255,255,255,.18); border-radius: 12px; background: rgba(255,255,255,.08); }
+    .meta dt { color: #c9dcd6; font-size: .76rem; }
+    .meta dd { margin: 2px 0 0; font-weight: 700; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px; padding: 22px 64px; border-bottom: 1px solid var(--line); background: #fbf6ec; }
+    nav a { padding: 5px 10px; color: var(--teal); font-size: .88rem; font-weight: 700; text-decoration: none; border-radius: 999px; }
+    nav a:hover, nav a:focus-visible { color: white; background: var(--teal); outline: none; }
+    section { padding: 28px 64px; border-bottom: 1px solid #eee5d7; scroll-margin-top: 18px; }
+    h2 { margin: 0 0 10px; color: var(--gold); font-size: 1.28rem; letter-spacing: -.02em; }
+    p { margin: 0; }
+    code { padding: 1px 6px; color: var(--gold); background: var(--cream); border-radius: 5px; }
+    a { color: var(--teal); }
+    .table-wrap { margin: 20px 0 14px; overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: .92rem; }
+    th, td { padding: 13px 15px; text-align: left; vertical-align: top; border-bottom: 1px solid #ebe2d3; }
+    th { color: #fffaf0; background: #355d5a; }
+    tbody tr:last-child td { border-bottom: 0; }
+    .note { color: var(--muted); font-size: .9rem; }
+    .contact { background: #f7f0e4; }
+    .email { display: inline-block; margin-top: 12px; padding: 10px 16px; color: white; font-weight: 800; text-decoration: none; background: var(--teal); border-radius: 9px; }
+    footer { padding: 24px 64px 34px; color: var(--muted); font-size: .84rem; }
+    @media (max-width: 640px) {
+      main { padding: 0; } article { border: 0; border-radius: 0; box-shadow: none; }
+      header, section { padding-left: 24px; padding-right: 24px; } header { padding-top: 42px; }
+      nav, footer { padding-left: 24px; padding-right: 24px; } .meta { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+<main><article>
+  <header>
+    <p class="eyebrow">HOTEL SHASHA · PRIVACY</p>
+    <h1>호텔 샤샤 개인정보처리방침</h1>
+    <p class="lead">호텔 샤샤 운영팀은 이용자의 개인정보를 소중히 다루며, 게임과 선택적인 Google Play Games 기능에서 처리되는 정보를 아래와 같이 안내합니다.</p>
+    <dl class="meta">
+      <div><dt>시행일</dt><dd>2026년 8월 5일</dd></div>
+      <div><dt>대상 앱</dt><dd>호텔 샤샤</dd></div>
+      <div><dt>운영자</dt><dd>호텔 샤샤 운영팀</dd></div>
+    </dl>
+  </header>
+
+  <nav aria-label="개인정보처리방침 목차">
+    <a href="#local">기기 저장</a><a href="#play-games">Google Play Games</a>
+    <a href="#security">보안</a><a href="#retention">보관·삭제</a><a href="#contact">문의</a>
+  </nav>
+
+  <section><h2>1. 기본 원칙</h2><p>앱은 광고, 인앱 결제 또는 개발자 자체 서버를 사용하지 않습니다. 개발자는 개인정보를 판매하지 않으며, 개발자 자체 분석 SDK나 자체 크래시 수집 SDK를 사용하지 않습니다. Google Play Games를 연결하지 않아도 로컬 저장으로 게임을 이용할 수 있습니다.</p></section>
+
+  <section id="local"><h2>2. 기기에 저장되는 정보</h2><p>게임 진행 상황, 골드와 평판, 객실과 시설 상태, 손님 친밀도, 이야기 진행, 효과음 설정 및 저장 시각이 앱 전용 저장 공간에 보관됩니다. 이 정보는 Google Play Games의 클라우드 저장을 사용하지 않는 한 기기 밖의 개발자 서버로 전송되지 않습니다.</p></section>
+
+  <section id="play-games">
+    <h2>3. 선택적인 Google Play Games 기능</h2>
+    <p>이용자가 Google Play Games를 연결하면 앱은 플레이어 이름과 연결 상태를 확인하고, Saved Games 기능을 통해 게임 진행을 <code>main</code> 저장 슬롯에 저장하거나 복원합니다. 저장 충돌이 발생하면 이용자가 적용할 저장본을 선택하며, 적용 전 기존 로컬 저장은 복구본으로 보존됩니다.</p>
+    <div class="table-wrap" role="region" aria-label="Google Play Games 처리 정보" tabindex="0"><table>
+      <thead><tr><th>처리될 수 있는 정보</th><th>주요 목적</th><th>처리 주체</th></tr></thead>
+      <tbody>
+        <tr><td>플레이어 이름·사용자 식별자</td><td>로그인, 게임 기능, 계정 관리</td><td>Google Play Games</td></tr>
+        <tr><td>앱 상호작용·게임 진행</td><td>클라우드 저장, 서비스 제공·분석</td><td>Google Play Games</td></tr>
+        <tr><td>진단 정보</td><td>안정성 개선과 문제 해결</td><td>Google Play Games</td></tr>
+        <tr><td>기기 또는 기타 식별자</td><td>게임 서비스 제공·분석</td><td>Google Play Games</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Google Play Games의 정보 처리는 Google의 <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noreferrer">개인정보처리방침</a>과 이용자의 Google Play Games 설정에 따릅니다.</p>
+  </section>
+
+  <section><h2>4. 이용 목적과 외부 처리</h2><p>처리되는 정보는 게임 진행 저장·복원, 로그인 상태 확인, 서비스 분석, 안정성 개선 및 문제 해결에 사용됩니다. 개발자는 이용자 정보를 광고 목적으로 사용하거나 판매하지 않습니다. Google Play Games 기능 제공을 위해 위 정보가 Google의 서비스에서 처리될 수 있습니다.</p></section>
+
+  <section id="security"><h2>5. 안전한 처리</h2><p>로컬 데이터는 Android 앱 전용 저장 공간에 보관됩니다. Google Play Games SDK가 전송하는 정보는 HTTPS를 사용해 전송 중 암호화됩니다. 앱은 정확한 위치, 연락처, 사진, 카메라, 마이크, 광고 식별자 또는 결제 정보를 개발자 자체 시스템으로 수집하지 않습니다.</p></section>
+
+  <section id="retention"><h2>6. 보관 및 삭제</h2><p>로컬 데이터는 이용자가 설정의 ‘첫날부터 다시 시작’을 실행하거나, Android 설정에서 앱 데이터를 삭제하거나, 앱을 제거할 때 삭제될 수 있습니다. Google Play Games에 저장된 정보는 이용자의 Google Play Games 프로필 및 데이터 관리 설정에서 삭제할 수 있습니다. 앱은 자체 회원 계정을 생성하지 않습니다.</p></section>
+
+  <section><h2>7. 아동의 개인정보</h2><p>앱은 아동만을 대상으로 설계되지 않았으며, 개발자가 아동의 개인정보를 의도적으로 직접 수집하지 않습니다. Google Play Games 이용에는 Google 계정 및 해당 서비스의 연령 관련 정책이 적용됩니다.</p></section>
+
+  <section><h2>8. 방침 변경</h2><p>게임 기능이나 정보 처리 방식이 변경되면 이 페이지의 내용과 시행일을 갱신합니다. 중요한 변경이 있는 경우 앱 또는 스토어 등록정보를 통해 알립니다.</p></section>
+
+  <section id="contact" class="contact"><h2>9. 문의</h2><p>개인정보 처리에 관한 문의는 아래 이메일로 보내주세요.</p><a class="email" href="mailto:x9893wjdcjf@gmail.com">x9893wjdcjf@gmail.com</a></section>
+  <footer>© 2026 호텔 샤샤 운영팀</footer>
+</article></main>
+</body>
+</html>
